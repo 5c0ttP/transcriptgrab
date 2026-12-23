@@ -1,4 +1,4 @@
-# TranscriptGrab for YouTube
+# <img src="extension/icons/128.png" width="48" height="48" align="absmiddle" alt=""> TranscriptGrab for YouTube
 
 TranscriptGrab is a free, open-source Chrome extension for copying and editing YouTube transcripts. Keep or remove timestamps, then save your work as Markdown or plain text. It runs locally in your browser without an API key or a build step.
 

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "TranscriptGrab for YouTube",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Copy, edit or download YouTube transcripts with or without timestamps. Save as Markdown or plain text.",
   "permissions": [
     "activeTab",
@@ -13,6 +13,8 @@
     "default_popup": "popup.html",
     "default_icon": {
       "16": "icons/16.png",
+      "20": "icons/20.png",
+      "24": "icons/24.png",
       "32": "icons/32.png"
     }
   },
