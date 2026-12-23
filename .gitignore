@@ -1,0 +1,17 @@
+# Local configuration and credentials
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crx
+*.zip
+*.log
+secrets.*
+credentials.*
+node_modules/
+.local/
+.tmp/
+
+# Historical internal planning notes
+docs/superpowers/

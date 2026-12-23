@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TranscriptGrab for YouTube</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="editor">
+  <main>
+    <h1><img src="icons/32.png" width="26" height="26" alt="">TranscriptGrab <span>for YouTube</span></h1>
+    <div id="title">Opening transcript...</div>
+    <div class="row">
+      <button id="copy" disabled><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8z M15 5V3H3v13h2"/></svg>Copy transcript</button>
+      <button id="strip" disabled>Remove timestamps</button>
+      <div class="downloads">
+      <button id="download" disabled><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Markdown (.md)</button>
+      <button id="txt" disabled><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Plain text (.txt)</button>
+      </div>
+    </div>
+    <textarea id="text" disabled aria-label="Transcript" spellcheck="false" autocomplete="off"></textarea>
+    <footer><span id="count"></span><div role="status">Copy or download your edits before closing this tab.</div></footer>
+  </main>
+  <script src="export.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>
